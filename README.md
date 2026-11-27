@@ -18,7 +18,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
 | | |
 |---|---|
 | **Alias** | DrakeDev23 |
-| **Roles** | Backend-Focused Full-Stack Developer · CTF Player · IT Student |
+| **Roles** | Backend-Focused Full-Stack Developer · CTF Player · IT Student · Student Security Researcher |
 | **Focus Areas** | Web Application Security · Penetration Testing · Backend Development |
 | **Operating Systems** | Arch Linux · Kali Linux · Ubuntu |
  
