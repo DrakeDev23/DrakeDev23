@@ -7,6 +7,7 @@
   <img src="https://komarev.com/ghpvc/?username=DrakeDev23&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0D1117&color=00FF41" alt="Profile views" />
 </p>
 </div>
+ 
 ---
  
 ## About Me
@@ -40,8 +41,10 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
   <tr>
     <td align="center" valign="middle" width="28%"><b>Reconnaissance &amp; Information Gathering</b></td>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="Nmap" />
       <img src="https://img.shields.io/badge/Subfinder-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="Subfinder" />
+      <img src="https://img.shields.io/badge/Assetfinder-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="Assetfinder" />
+      <img src="https://img.shields.io/badge/httpx-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="httpx" />
+      <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="Nmap" />
       <img src="https://img.shields.io/badge/theHarvester-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="theHarvester" />
       <img src="https://img.shields.io/badge/WhatWeb-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="WhatWeb" />
       <img src="https://img.shields.io/badge/Shodan-0D1117?style=for-the-badge&logo=shodan&logoColor=FF003C" alt="Shodan" />
@@ -50,10 +53,12 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
   <tr>
     <td align="center" valign="middle" width="28%"><b>Scanning &amp; Enumeration</b></td>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Nikto-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="Nikto" />
       <img src="https://img.shields.io/badge/Gobuster-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="Gobuster" />
       <img src="https://img.shields.io/badge/ffuf-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="ffuf" />
       <img src="https://img.shields.io/badge/Dirsearch-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="Dirsearch" />
+      <img src="https://img.shields.io/badge/Katana-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="Katana" />
+      <img src="https://img.shields.io/badge/Nikto-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=00FF41" alt="Nikto" />
+      <img src="https://img.shields.io/badge/Nuclei-0D1117?style=for-the-badge&logo=go&logoColor=00E5FF" alt="Nuclei" />
     </td>
   </tr>
   <tr>
@@ -82,6 +87,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
   </tr>
 </table>
 </div>
+ 
 ---
  
 <div align="center">
@@ -94,7 +100,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
       <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,c,cs,java,php,bash&perline=5&theme=dark" alt="Languages" />
     </td>
     <td align="center" valign="top" width="50%">
-      <h4>Backend & APIs</h4>
+      <h4>Backend &amp; APIs</h4>
       <img src="https://skillicons.dev/icons?i=django,flask,fastapi,laravel,dotnet&perline=5&theme=dark" alt="Backend frameworks" />
       <br><br>
       <img src="https://img.shields.io/badge/Pydantic-0D1117?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" />
@@ -120,7 +126,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
       <img src="https://img.shields.io/badge/Neon_DB-0D1117?style=for-the-badge&logo=neon&logoColor=00E599" alt="Neon DB" />
     </td>
     <td align="center" valign="top" width="50%">
-      <h4>Infrastructure & Cloud</h4>
+      <h4>Infrastructure &amp; Cloud</h4>
       <img src="https://skillicons.dev/icons?i=docker,aws,vercel,cloudflare,netlify&perline=5&theme=dark" alt="Infrastructure" />
     </td>
   </tr>
@@ -137,6 +143,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
   </tr>
 </table>
 </div>
+ 
 ---
  
 ## GitHub Stats
@@ -146,6 +153,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
 &nbsp;
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DrakeDev23&layout=compact&langs_count=10&hide_border=false&border_color=00FF41&border_radius=4&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&card_width=360&custom_title=Most%20Used%20Languages" alt="Most used languages" height="175" />
 </div>
+ 
 ---
  
 ## Connect
