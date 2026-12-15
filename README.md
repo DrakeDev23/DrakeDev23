@@ -97,7 +97,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
   <tr>
     <td align="center" valign="top" width="50%">
       <h4>Languages</h4>
-      <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,c,cs,java,php,bash&perline=5&theme=dark" alt="Languages" />
+      <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,c,cs,java,kotlin,php,bash&perline=5&theme=dark" alt="Languages" />
     </td>
     <td align="center" valign="top" width="50%">
       <h4>Backend &amp; APIs</h4>
@@ -105,6 +105,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
       <br><br>
       <img src="https://img.shields.io/badge/Pydantic-0D1117?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" />
       <img src="https://img.shields.io/badge/SQLAlchemy-0D1117?style=for-the-badge&logo=sqlalchemy&logoColor=FF003C" alt="SQLAlchemy" />
+      <img src="https://img.shields.io/badge/Ktor-0D1117?style=for-the-badge&logo=ktor&logoColor=087CFA" alt="Ktor" />
     </td>
   </tr>
   <tr>
@@ -116,6 +117,7 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
       <h4>Mobile</h4>
       <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
       <img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
+      <img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
     </td>
   </tr>
   <tr>
@@ -170,4 +172,3 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B00,100:00FF41&height=100&section=footer&text=root@drakedev23:~%23%20exit%200&fontSize=16&fontColor=00FF41&fontAlignY=65" width="100%" alt="Footer" />
 </div>
- 
