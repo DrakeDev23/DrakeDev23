@@ -117,7 +117,6 @@ I'm an IT student who builds backend systems and then tries to break them. My wo
       <h4>Mobile</h4>
       <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
       <img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
-      <img src="https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
     </td>
   </tr>
   <tr>
