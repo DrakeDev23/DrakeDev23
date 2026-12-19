@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B00,100:00FF41&height=160&section=header&text=DRAKEDEV23&fontSize=55&fontColor=00FF41&fontAlignY=38&desc=Student%20Security%20Researcher%20%7C%20Backend-Focused%20Full-Stack%20Developer&descAlignY=62&descSize=14&descColor=C9D1D9" width="100%" alt="DrakeDev23 banner" />
 <p>
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&labelColor=0D1117" alt="Status" />
-  <img src="https://img.shields.io/badge/FOCUS-SECURITY_%26_BACKEND-FF003C?style=for-the-badge&labelColor=0D1117" alt="Focus" />
+  <img src="https://img.shields.io/badge/FOCUS-SECURITY_%26_BACKEND Engineering-FF003C?style=for-the-badge&labelColor=0D1117" alt="Focus" />
   <a href="https://github.com/DrakeDev23"><img src="https://img.shields.io/github/followers/DrakeDev23?style=for-the-badge&logo=github&logoColor=00FF41&label=FOLLOWERS&labelColor=0D1117&color=161B22" alt="Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=DrakeDev23&style=for-the-badge&label=PROFILE+VIEWS&labelColor=0D1117&color=00FF41" alt="Profile views" />
 </p>
