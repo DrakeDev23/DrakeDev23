@@ -7,7 +7,6 @@
 
 <h1><img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=48&duration=1&pause=1000&color=F5EFDF&background=1F2A44&center=true&vCenter=true&repeat=false&width=880&height=130&lines=DRAKEDEV23" width="100%" alt="DRAKEDEV23" /></h1>
 
-**Student Security Researcher | Backend-Focused Full-Stack Developer**
 
 <img src="https://bitbadges.vercel.app/badge/STATUS/1F2A44?scale=md&textColor=white" height="30" alt="Status:" /><img src="https://bitbadges.vercel.app/badge/ONLINE/C0392B?scale=md&textColor=white" height="30" alt="online" /> <img src="https://bitbadges.vercel.app/badge/FOCUS/C0392B?scale=md&textColor=white" height="30" alt="Focus:" /><img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=11&duration=1&pause=1000&color=FFFFFF&background=1F2A44&center=true&vCenter=true&repeat=false&width=350&height=30&lines=SECURITY+%26+BACKEND+ENGINEERING" height="30" alt="security and backend engineering" /><br>
 <a href="https://github.com/DrakeDev23"><img src="https://img.shields.io/github/followers/DrakeDev23?style=flat-square&label=FOLLOWERS&labelColor=F5EFDF&color=1F2A44" alt="Followers" /></a> <img src="https://komarev.com/ghpvc/?username=DrakeDev23&style=flat-square&label=PROFILE+VIEWS&labelColor=F5EFDF&color=1F2A44" alt="Profile views" />
