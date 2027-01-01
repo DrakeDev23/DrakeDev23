@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=52&duration=1&pause=1000&color=3DF5A0&background=0A0E13&center=true&vCenter=true&repeat=false&width=880&height=150&lines=DRAKEDEV23" width="100%" alt="DRAKEDEV23" />
+<img src="https://readme-typing-svg.demolab.com/? font=Press+Start+2P&size=52&duration=1&pause=1000&color=3DF5A0&background=0A0E13&center=true&vCenter=true&repeat=false&width=880&height=150&lines=DRAKEDEV23" width="100%" alt="DRAKEDEV23" />
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-0E8F55?style=for-the-badge&labelColor=1B2733" height="28" alt="Status: online" />
 <img src="https://img.shields.io/badge/FOCUS-SECURITY%20%26%20BACKEND%20ENGINEERING-C9303F?style=for-the-badge&labelColor=1B2733" height="28" alt="Focus: security and backend engineering" /><br>
